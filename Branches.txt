@@ -38,7 +38,7 @@ SFOC protects CTRA installments and designated protected buildings.
 Its protection remit is limited to stationary targets and fixed locations. For example, SFOC protects a missile base, but does not protect a moving cargo truck transporting the missile.
 SFOC does not provide mobile convoy, cargo-transport, or executive-movement security under this remit.
 SFOC personnel are called Agents.
-SFOC personnel commonly staff CTRA detention facilities alongside UOD Civil.
+SFOC personnel commonly staff CTRA detention facilities alongside UOD Civil. SFOC holds command authority within those detention facilities; UOD Civil assists with staffing but does not hold facility command.
 Do not expand SFOC's remit to moving assets unless Gold explicitly changes this canon.
 
 MFC / MED CORE
