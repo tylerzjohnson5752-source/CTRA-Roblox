@@ -60,11 +60,17 @@ AIU deployment is not an ordinary unrestricted vehicle assignment. AETHER contac
 Audi vehicles cannot be driven out of the vault without the required authorization process. The complete approval and release procedure must be confirmed by Gold before implementation.
 Prior records mention AIU-309 and AIU-312, but do not infer that these are the only AIU units.
 
-9. OPERATIONAL SYSTEMS
+9. MOTORPOOL
+UOD vehicles are checked out at the motorpool desk rather than being permanently assigned to individual Operators.
+The motorpool desk clerk is the point of issue. An in-universe joke suggests she might be persuaded to issue a requested service vehicle; this is not a formal authorization policy.
+Detailed checkout eligibility, special-vehicle approvals, vehicle return, and checkout recordkeeping remain to be specified.
+See UODMOTORPOOL.txt and UODMOTOR SPEC.txt.
+
+10. OPERATIONAL SYSTEMS
 UOD works with ClearLine CAD for unit roster/status, communications, dispatch, and incident logging.
 See ClearLine.txt.
 
-10. UNKNOWN / NOT TO INVENT
+11. UNKNOWN / NOT TO INVENT
 Complete UOD command chart.
 All sector boundaries and geographic maps.
 Full patrol policy.
@@ -72,5 +78,6 @@ Full unit numbering scheme beyond unique three-digit IDs.
 All UOD job titles and rank appointments.
 Complete speed-unit operating rules.
 Complete AIU vault and deployment procedure.
+Detailed motorpool checkout eligibility, approval, return, and recordkeeping.
 Full UOD fleet-to-unit assignments.
 Gold must provide or approve missing details.
