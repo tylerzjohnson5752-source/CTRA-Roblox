@@ -1,0 +1,62 @@
+UOD — BRANCH REFERENCE
+Status: Foundational canon reference
+Authority: Gold, Project Owner
+
+1. IDENTITY
+UOD is an established CTRA operational branch and Gold's favorite branch.
+UOD personnel are called Operators.
+
+2. SECTORS
+Established UOD sector identifiers:
+303
+309
+220
+012
+837
+
+Do not invent additional UOD sectors or reinterpret these identifiers without Gold's approval.
+
+3. UNIT IDENTIFICATION
+UOD unit IDs are unique three-digit identifiers.
+A known callsign convention is the three-digit unit ID followed by the sector's final digit.
+Example: unit 214 in sector 309 may be identified as 214-9.
+Do not confuse a unit ID with a sector identifier.
+
+4. PERSONNEL / FIELD ORGANIZATION
+A Sector Field Advisor is an established field-administration and on-field-supervision role.
+A prior Sector 309 example included supervision of 23 Operators, coordination of patrol responses, advising Operators, monitoring incidents, and overseeing routine field decisions. Treat the number 23 as that example's staffing context, not a universal sector staffing rule.
+Field Advisors may have supervisory radio/MDT and command-channel access in the established role context.
+
+5. TACTICAL CERTIFICATION
+Tactical certification is an established qualification. A tactical-certified Uniformed Officer is identified on UOD vehicles by a small blue stripe beneath the UOD side decal.
+Specific qualification criteria and the full list of authorized equipment require confirmation.
+
+6. SPECIALIZED SPEED UNITS
+Speed units are established, with examples including:
+Speed-309
+Speed-220
+Speed-303
+Air-6
+Prior procedure references include a Field Command order for all speed-certified units to go SUPRA during a pursuit.
+Exact eligibility, equipment, limitations, and enforcement procedure need Gold's complete source specifications.
+
+7. AIU — AUDI INTERCEPTION UNITS
+AIU means Audi Interception Units.
+AIU deployment is not an ordinary unrestricted vehicle assignment. AETHER contacts the on-duty sector Field Advisor(s) to request deployment.
+Audi vehicles cannot be driven out of the vault without the required authorization process. The complete approval and release procedure must be confirmed by Gold before implementation.
+Prior records mention AIU-309 and AIU-312, but do not infer that these are the only AIU units.
+
+8. OPERATIONAL SYSTEMS
+UOD works with ClearLine CAD for unit roster/status, communications, dispatch, and incident logging.
+See ClearLine.txt.
+
+9. UNKNOWN / NOT TO INVENT
+Complete UOD command chart.
+All sector boundaries and geographic maps.
+Full patrol policy.
+Full unit numbering scheme beyond unique three-digit IDs.
+All UOD job titles and rank appointments.
+Complete speed-unit operating rules.
+Complete AIU vault and deployment procedure.
+Full UOD fleet-to-unit assignments.
+Gold must provide or approve missing details.
