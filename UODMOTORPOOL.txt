@@ -1,5 +1,5 @@
 UOD MOTORPOOL — FLEET REGISTER
-Status: User-confirmed vehicle lineup and configurations
+Status: User-confirmed vehicle lineup, configurations, and package restrictions
 Authority: Gold, Project Owner
 
 1. AUTHORIZED UOD FLEET
@@ -11,7 +11,7 @@ Authority: Gold, Project Owner
 | Dodge Charger | High-Speed |
 | Dodge Durango | Standard |
 | Dodge Challenger | High-Speed |
-| Dodge Hornet | Additional Armor |
+| Dodge Hornet | Additional Armor / Permanent Armored Package |
 | Chevrolet Tahoe | Standard / Tactical |
 | RAM 1500 | Additional Armor & Heated Seats |
 | BMW X5 | High-Speed |
@@ -21,14 +21,47 @@ Authority: Gold, Project Owner
 
 The configurations above are the approved UOD motorpool designations. Preserve their wording. Do not infer additional configurations or equipment beyond what is explicitly listed.
 
-2. UOD VEHICLE APPEARANCE
+2. PACKAGE AUTHORIZATION
+
+TACTICAL PACKAGE
+Only two vehicles in the entire UOD fleet may receive the Tactical Package:
+- Ford Explorer — authorized.
+- Chevrolet Tahoe — authorized.
+- Every other fleet vehicle — not authorized.
+
+The Tactical Package includes the Standard UOD Package plus its documented tactical additions. See UODMOTOR SPEC.txt for the complete equipment and lighting configuration.
+A blue stripe beneath the UOD side decal identifies a tactical-certified Uniformed Operator; it is a personnel/qualification marker and should not be treated as a general vehicle trim stripe.
+
+HIGH-SPEED PACKAGE
+Authorized vehicles:
+- Dodge Charger — permanent.
+- Dodge Challenger — permanent.
+- BMW X5 — removable.
+
+The BMW X5 retains standard UOD equipment when fitted with the High-Speed Package, except that suspect-compartment equipment is omitted while the package is installed.
+See UODMOTOR SPEC.txt for the complete High-Speed Package configuration.
+
+DODGE HORNET ARMORED PACKAGE
+- Standard UOD Package.
+- Additional exterior armor.
+- Permanent armor package.
+- The package is locked/permanent and cannot be removed.
+
+DODGE AND MERCEDES-BENZ PACKAGE PERMANENCE
+Special modification packages on Dodge and Mercedes-Benz vehicles are permanent:
+- Approved packages must remain installed.
+- Special packages cannot be removed.
+- No modifications beyond those authorized in the fleet documentation are permitted.
+- Vehicles without special packages retain their documented standard configuration.
+
+3. UOD VEHICLE APPEARANCE
 - Black body.
 - Gray accents.
 - Large "UOD" decals on both sides.
 - Three-digit sector number.
-- Tactical-certified Uniformed Officer vehicles receive a small blue stripe beneath the UOD side decal.
+- Tactical-certified Uniformed Operator vehicles receive a small blue stripe beneath the UOD side decal.
 
-3. EMERGENCY LIGHTING
+4. EMERGENCY LIGHTING — GENERAL PLACEMENT
 
 SUVs and trucks:
 - Under step-downs.
@@ -46,22 +79,26 @@ Sedans and other vehicles:
 - Windshields.
 - Atop the vehicle.
 
-4. LIGHT COLORS / PHASES
+5. LIGHT COLORS / PHASES
 Established colors:
 - Blue.
 - White.
 - Black, by phase.
 - Yellow/orange for traffic advisory.
 
+The Tactical Package has a specific restriction: Phase A lighting ONLY.
 Do not invent exact flash patterns, phase definitions, color sequencing, or legal meanings. Those require Gold's specifications.
 
-5. SPECIAL VEHICLE GROUPS
+6. SPECIAL VEHICLE GROUPS
 AIU = Audi Interception Units.
 The Audi RS6 Avant is designated EXPERIMENTAL V12 PURSUIT.
 Specialized speed units exist; see UOD.txt.
 Do not assume every Audi is an AIU vehicle or that every fleet vehicle is assigned to patrol.
 
-6. REMAINING UNCONFIRMED DETAILS
+7. ENGINEERING VALIDATION NOTE
+The High-Speed Package combines performance modifications with additional exterior armor. The additional armor requires engineering validation for braking, handling, and crashworthiness, especially alongside the performance upgrades. Do not treat package implementation as complete without that validation.
+
+8. REMAINING UNCONFIRMED DETAILS
 Exact model years and production trims.
 Technical engine specifications beyond the stated Experimental V12 Pursuit designation.
 Horsepower, torque, top speed, acceleration, transmission, and drivetrain.
@@ -69,10 +106,10 @@ Handling / suspension tuning.
 Vehicle health or damage values.
 Fuel capacity or consumption.
 Brake performance.
-Exact armor / ballistic protection specifications for configurations marked Tactical, Optional Armor, or Additional Armor.
+Exact armor / ballistic protection specifications.
 Equipment storage.
 Radio / MDT hardware.
-Siren and horn configuration.
+Siren and horn configuration outside the package details documented in UODMOTOR SPEC.txt.
 Lightbar model or exact flash pattern.
 Interior equipment beyond Heated Seats where specified.
 Exact individual vehicle-to-unit assignments.
