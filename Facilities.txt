@@ -3,7 +3,7 @@ Status: Foundational canon reference
 Authority: Gold, Project Owner
 
 1. GENERAL
-CTRA maintains its own institutional infrastructure, including hospitals and jails, in addition to operational facilities.
+CTRA maintains its own institutional infrastructure, including hospitals, jails, and other operational facilities.
 The world should reflect that CTRA is a broad agency with public-facing, operational, medical, and restricted functions.
 
 2. FACILITY TERMS
@@ -18,13 +18,19 @@ Do not treat these as interchangeable. Use the term attached to the established 
 - Fort Garnish — Miami; established CNC facility.
 - AXIS has an installment around Rhode Island.
 
-4. MEDICAL / CORRECTIONS
-CTRA operates its own hospitals and jails.
+4. SECURITY
+SFOC (Security Force of CTRA) protects CTRA installments and designated protected buildings.
+SFOC's remit covers stationary targets and fixed locations. A missile base is within its protection remit; a cargo truck transporting that missile is not.
+SFOC does not provide protection for moving cargo, convoys, or other mobile targets under this remit.
+
+5. MEDICAL / CORRECTIONS
+CTRA operates its own hospitals and detention facilities / jails.
+CTRA detention facilities are usually staffed by SFOC and UOD Civil.
 Medicare Stationary supports and maintains Med Core facilities.
 
-5. ROBLOX WORLD APPLICATION
+6. ROBLOX WORLD APPLICATION
 The planned game world is a large open island, slightly larger than the ER:LC map, with most buildings enterable.
 Potential building categories include civilian, commercial, government, medical, corrections, agency, and transportation facilities. These are world-design categories, not a list of already approved facility names.
 
-6. UNCONFIRMED
+7. UNCONFIRMED
 No complete facility directory, island name, island location, facility map, jail names, hospital names, or base inventory is established in this file. Do not invent official locations or names.
