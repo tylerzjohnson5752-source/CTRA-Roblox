@@ -33,8 +33,13 @@ Established branch. Personnel are called Technicians. Associated with technology
 ROD
 Established restricted organization. ROD Operators receive the RE restricted-duty designation. Do not invent an expansion for ROD.
 
-SFOC
-Established organization. Personnel are called Agents. Further duties and expansion require confirmation.
+SFOC — SECURITY FORCE OF CTRA
+SFOC protects CTRA installments and designated protected buildings.
+Its protection remit is limited to stationary targets and fixed locations. For example, SFOC protects a missile base, but does not protect a moving cargo truck transporting the missile.
+SFOC does not provide mobile convoy, cargo-transport, or executive-movement security under this remit.
+SFOC personnel are called Agents.
+SFOC personnel commonly staff CTRA detention facilities alongside UOD Civil.
+Do not expand SFOC's remit to moving assets unless Gold explicitly changes this canon.
 
 MFC / MED CORE
 MFC is associated with CTRA's Medical Force. Med Core includes Trauma, ADV, UMU, and SWORD Combative Medicine. UMU-830 is an established designation. See MedCore.txt.
