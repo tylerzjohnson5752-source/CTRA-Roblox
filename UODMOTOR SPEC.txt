@@ -151,7 +151,13 @@ The vehicle is assigned to UOD Uniformed personnel with pursuit certification. D
 | Mercedes-Benz S-Class | Command |
 | Audi RS6 Avant | EXPERIMENTAL V12 PURSUIT |
 
-10. EMERGENCY LIGHTING PLACEMENT — GENERAL
+10. MOTORPOOL CHECKOUT
+UOD vehicles are checked out at the motorpool desk. Vehicles are issued through the desk rather than being permanently assigned to individual Operators.
+An informal in-universe joke holds that the motorpool desk clerk might be persuaded to issue a requested service vehicle. This is not a formal authorization rule or guaranteed service.
+
+Detailed checkout eligibility, special-vehicle approval, vehicle return, and recordkeeping procedures have not yet been specified.
+
+11. EMERGENCY LIGHTING PLACEMENT — GENERAL
 
 SUVs and trucks:
 - Under step-downs.
@@ -170,7 +176,7 @@ Sedans and other vehicles:
 - Windshields.
 - Atop vehicle.
 
-11. LIGHT COLORS
+12. LIGHT COLORS
 - Blue.
 - White.
 - Black by phase.
@@ -183,14 +189,14 @@ Package-specific phase restrictions:
 
 The terms "phase" and the listed colors are established. Exact phase definitions, flash sequences, activation controls, and vehicle-specific configurations outside the stated restrictions are not specified in the available record.
 
-12. AIU / AUDI RESTRICTIONS
+13. AIU / AUDI RESTRICTIONS
 AIU means Audi Interception Units.
 AETHER requests deployment from the on-duty sector Field Advisor(s).
 Audi vehicles cannot be driven out of the vault without the required authorization.
 The Audi RS6 Avant has the designated configuration EXPERIMENTAL V12 PURSUIT and is assigned to UOD Uniformed personnel with pursuit certification.
 The full authorization, vault access, release, return, and logging procedure must be supplied by Gold. Do not implement an invented procedure.
 
-13. TECHNICAL SPECIFICATIONS NOT YET CONFIRMED
+14. TECHNICAL SPECIFICATIONS NOT YET CONFIRMED
 Do not invent any of the following:
 - Model year or exact production trim.
 - Exact horsepower, torque, top speed, acceleration, or other performance figures for any vehicle.
@@ -208,5 +214,5 @@ Do not invent any of the following:
 - Interior equipment beyond Heated Seats where listed and the Tactical rifle mount between the front seats.
 - Exact individual vehicle-to-unit assignments beyond the RS6 pursuit-certified assignment and stated per-state allocation.
 
-14. IMPLEMENTATION NOTE
+15. IMPLEMENTATION NOTE
 The Roblox vehicle system should keep vehicle data configurable so Gold can supply exact specifications later without rebuilding the entire driving framework. Enforce package authorization, package contents, removability, permanence, pursuit-certification assignment, and emergency-lighting/siren restrictions separately from the vehicle's base model configuration.
