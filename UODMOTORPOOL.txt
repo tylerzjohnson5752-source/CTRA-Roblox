@@ -1,5 +1,5 @@
 UOD MOTORPOOL — FLEET REGISTER
-Status: User-confirmed vehicle lineup, configurations, and package restrictions
+Status: User-confirmed vehicle lineup, configurations, package restrictions, and checkout procedure
 Authority: Gold, Project Owner
 
 1. AUTHORIZED UOD FLEET
@@ -21,7 +21,19 @@ Authority: Gold, Project Owner
 
 The configurations above are the approved UOD motorpool designations. Preserve their wording. Do not infer additional configurations or equipment beyond what is explicitly listed.
 
-2. PACKAGE AUTHORIZATION
+2. VEHICLE CHECKOUT
+UOD vehicles are checked out at the motorpool desk.
+Vehicles are issued through the desk rather than being permanently assigned to individual Operators.
+The desk clerk is known informally for potentially being persuaded to issue a requested service vehicle. This is a humorous in-universe detail, not a formal authorization rule or guaranteed service.
+
+The following checkout details are not yet specified:
+- Which personnel categories and paygrades may check out each vehicle.
+- Whether supervisor approval is required for special packages.
+- How a vehicle is checked out and returned in the records system.
+- Whether checkout records include unit ID, operator, sector, time, vehicle condition, fuel, and mileage.
+- Rules for damaged, overdue, or unreturned vehicles.
+
+3. PACKAGE AUTHORIZATION
 
 TACTICAL PACKAGE
 Only two vehicles in the entire UOD fleet may receive the Tactical Package:
@@ -61,7 +73,7 @@ Special modification packages on Dodge and Mercedes-Benz vehicles are permanent:
 - No modifications beyond those authorized in the fleet documentation are permitted.
 - Vehicles without special packages retain their documented standard configuration.
 
-3. AUDI RS6 AVANT — EXPERIMENTAL V12 PURSUIT
+4. AUDI RS6 AVANT — EXPERIMENTAL V12 PURSUIT
 The Audi RS6 Avant receives the CTRA Specialized Pursuit Configuration:
 - Custom V12 engine.
 - Twin superchargers / forced induction.
@@ -78,14 +90,14 @@ Assignment:
 
 The Audi RS6 Avant's complete specialized pursuit configuration is documented in UODMOTOR SPEC.txt. Do not invent horsepower, torque, speed, acceleration, or other unprovided performance figures.
 
-4. UOD VEHICLE APPEARANCE
+5. UOD VEHICLE APPEARANCE
 - Black body.
 - Gray accents.
 - Large "UOD" decals on both sides.
 - Three-digit sector number.
 - Tactical-certified Uniformed Operator vehicles receive a small blue stripe beneath the UOD side decal.
 
-5. EMERGENCY LIGHTING — GENERAL PLACEMENT
+6. EMERGENCY LIGHTING — GENERAL PLACEMENT
 
 SUVs and trucks:
 - Under step-downs.
@@ -103,7 +115,7 @@ Sedans and other vehicles:
 - Windshields.
 - Atop the vehicle.
 
-6. LIGHT COLORS / PHASES
+7. LIGHT COLORS / PHASES
 Established colors:
 - Blue.
 - White.
@@ -116,16 +128,16 @@ Package-specific phase restrictions:
 
 Do not invent exact flash patterns, phase definitions, color sequencing, or legal meanings. Those require Gold's specifications.
 
-7. SPECIAL VEHICLE GROUPS
+8. SPECIAL VEHICLE GROUPS
 AIU = Audi Interception Units.
 The Audi RS6 Avant is designated EXPERIMENTAL V12 PURSUIT.
 Specialized speed units exist; see UOD.txt.
 Do not assume every Audi is an AIU vehicle or that every fleet vehicle is assigned to patrol.
 
-8. ENGINEERING VALIDATION NOTE
+9. ENGINEERING VALIDATION NOTE
 The High-Speed Package combines performance modifications with additional exterior armor. The additional armor requires engineering validation for braking, handling, and crashworthiness, especially alongside the performance upgrades. Do not treat package implementation as complete without that validation.
 
-9. REMAINING UNCONFIRMED DETAILS
+10. REMAINING UNCONFIRMED DETAILS
 Exact model years and production trims, except where the RS6 configuration specifies custom V12.
 Horsepower, torque, top speed, acceleration, and other performance figures.
 Transmission and drivetrain details.
@@ -140,5 +152,6 @@ Exact lighting flash patterns.
 Interior equipment beyond Heated Seats where specified.
 Exact individual vehicle-to-unit assignments beyond the RS6 pursuit-certified assignment.
 Exact statewide placement of the 2–3 RS6 vehicles per state.
+Motorpool checkout eligibility, approval, return, and recordkeeping rules.
 
 Do not replace the approved lineup with generic police vehicle suggestions or add new makes/models without Gold's approval.
