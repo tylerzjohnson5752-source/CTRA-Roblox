@@ -1,0 +1,40 @@
+CNC — CTRA NAVAL COMMAND
+Status: User-confirmed branch reference
+Authority: Gold, Project Owner
+
+1. IDENTITY
+CNC means CTRA Naval Command.
+CNC is an independent CTRA branch.
+
+2. MILITARY RELATIONSHIPS
+- SHIELD complements the Army.
+- SWORD complements the Marines.
+- CTRA Air Force provides the air component.
+- CNC provides the naval component.
+
+3. PERSONNEL
+CNC personnel are called Sailors.
+
+4. DIVISIONS
+MDOCNC — maritime / vessel operations.
+DFOCNC — deployable forces.
+DBFOCNC — special operations.
+MAOCNC — marine aviation and search and rescue (SAR).
+AD — administration.
+
+5. ESTABLISHED RESPONSIBILITIES
+- Vessel operation and upkeep.
+- Naval missions.
+- Dock, bay, and base checkpoints.
+- Special operations.
+- Search and rescue.
+- Administration.
+
+6. FACILITY
+Fort Garnish — Miami.
+
+7. FACILITY TERMINOLOGY
+CTRA facility terms include Base, Fort, and Installment. Do not treat these as interchangeable without Gold's direction.
+
+8. UNCONFIRMED
+Full ship list, vessel classes, hull numbers, aircraft, fleet specifications, uniform standards, division command hierarchy, and detailed operational procedures are not recorded here. Do not invent them.
