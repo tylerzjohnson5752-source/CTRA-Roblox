@@ -1,0 +1,80 @@
+CTRA — BRANCH DIRECTORY
+Central Tactical Regulation Agency
+Status: Foundational canon reference
+Authority: Gold, Project Owner
+
+GENERAL
+CTRA contains multiple branches and affiliated organizations. Preserve the names and confirmed distinctions below. Do not invent expansions, duties, subdivisions, or command relationships where marked unconfirmed.
+
+EXECUTIVE DESIGNATIONS
+X-00 — Primary Director. Highest publicly recognized authority. Privately answers to no one. The personal name of X-00 is classified and may only appear inside the authorized X-00 file. X-00 and X-02 can command VIGIL and AETHER black operations.
+X-01 — Deputy.
+X-02 — Classified Operations / Outreach Chief.
+X-03 — Public Affairs / Black Operations Chief; holds SPECTRE-XAG authority.
+The exact full scope of X-03 and SPECTRE-XAG authority remains to be documented.
+
+UOD
+Established operational branch. UOD personnel are called Operators. UOD is Gold's favorite branch. See UOD.txt.
+
+SWORD
+Established branch. SWORD personnel are called Operators. SHIELD Army complements SWORD Marines. SWORD has a 1st Specialized Combat Division, a 102nd Infantry, and a 003rd SWORD element mentioned in prior canon. Detailed current organization and exact hierarchy require Gold's dedicated confirmation.
+Known training: Basic Military Training (BMT) lasts 2 months; the 120th pipeline is 4 weeks and follows BMT recommendation.
+SWORD has a connection to Combative Medicine through Med Core.
+
+SHIELD
+Established branch. SHIELD Army is the Army counterpart to SWORD Marines. Further duties, divisions, and personnel terminology require confirmation.
+
+VIGIL
+Established organization. Personnel are called Agents. Associated with classified operations and intelligence/special operations. X-00 and X-02 can command VIGIL black operations. Further structure requires confirmation.
+
+AETHER
+Established branch. Personnel are called Technicians. Associated with technology, systems, and dispatch. X-00 and X-02 can command AETHER black operations. Further structure requires confirmation.
+
+ROD
+Established restricted organization. ROD Operators receive the RE restricted-duty designation. Do not invent an expansion for ROD.
+
+SFOC
+Established organization. Personnel are called Agents. Further duties and expansion require confirmation.
+
+MFC / MED CORE
+MFC is associated with CTRA's Medical Force. Med Core includes Trauma, ADV, UMU, and SWORD Combative Medicine. UMU-830 is an established designation. See MedCore.txt.
+
+CAF
+Established CTRA organization. Full expansion and duties require confirmation.
+
+CLOG
+Established CTRA organization associated with the agency's logistics structure. Exact duties and organization require confirmation.
+
+CNC — CTRA NAVAL COMMAND
+Independent CTRA branch. Personnel are called Sailors.
+CNC complements SHIELD Army, SWORD Marines, and CTRA Air Force.
+Known divisions:
+MDOCNC — maritime / vessel operations.
+DFOCNC — deployable forces.
+DBFOCNC — special operations.
+MAOCNC — marine aviation / search and rescue.
+AD — administration.
+Known responsibilities include vessel operation and upkeep, missions, dock/bay/base checkpoints, special operations, search and rescue, and administration.
+CLog is associated with agency logistics. Do not assume further ownership or support boundaries without Gold's confirmation.
+Known facility: Fort Garnish, Miami.
+See CNC.txt.
+
+HOUND
+Established sister organization associated with the GCI founder/director. Further relationship and duties require confirmation.
+
+AXIS
+Established organization with an installment around Rhode Island. Further duties and relationship to CTRA require confirmation.
+
+XPD
+Established designation with a +5% base bonus. Full expansion and organizational placement require confirmation.
+
+PERSONNEL TERMINOLOGY
+UOD and SWORD personnel: Operators.
+AETHER personnel: Technicians.
+VIGIL and SFOC personnel: Agents.
+CNC personnel: Sailors.
+Med Core has medical role titles including Junior Paramedic, Paramedic, Senior Paramedic, and Advanced Paramedic.
+Do not replace branch-specific personnel terms with generic "employees" in interfaces where the branch term is known.
+
+CANON RULE
+Unknown does not mean permission to invent. Gold approves all new branch canon.
