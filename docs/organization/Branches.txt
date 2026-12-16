@@ -14,7 +14,7 @@ X-03 — Public Affairs / Black Operations Chief; holds SPECTRE-XAG authority.
 The exact full scope of X-03 and SPECTRE-XAG authority remains to be documented.
 
 UOD
-Established operational branch. UOD operational personnel are called Operators. UOD also includes UOD Civil, whose personnel are formally classified as Non-Combative UOD Personnel. UOD Civil handles processing, municipal detention coordination, paperwork, and support roles such as cooks and accountants. See UOD.txt.
+Established operational branch. UOD operational personnel are called Operators. UOD also includes UOD Civil, whose personnel are formally classified as Non-Combative UOD Personnel. UOD Civil handles processing, municipal detention coordination, paperwork, and support roles such as cooks and accountants. See ../branches/uod/UOD.txt.
 
 SWORD
 Established branch. SWORD personnel are called Operators. SHIELD Army complements SWORD Marines. SWORD has a 1st Specialized Combat Division, a 102nd Infantry, and a 003rd SWORD element mentioned in prior canon. Detailed current organization and exact hierarchy require Gold's dedicated confirmation.
@@ -42,7 +42,7 @@ SFOC personnel commonly staff CTRA detention facilities alongside UOD Civil. SFO
 Do not expand SFOC's remit to moving assets unless Gold explicitly changes this canon.
 
 MFC / MED CORE
-MFC is associated with CTRA's Medical Force. Med Core includes Trauma, ADV, UMU, and SWORD Combative Medicine. UMU-830 is an established designation. See MedCore.txt.
+MFC is associated with CTRA's Medical Force. Med Core includes Trauma, ADV, UMU, and SWORD Combative Medicine. UMU-830 is an established designation. See ../branches/medical/MedCore.txt.
 
 CAF
 Established CTRA organization. Full expansion and duties require confirmation.
@@ -62,7 +62,7 @@ AD — administration.
 Known responsibilities include vessel operation and upkeep, missions, dock/bay/base checkpoints, special operations, search and rescue, and administration.
 CLog is associated with agency logistics. Do not assume further ownership or support boundaries without Gold's confirmation.
 Known facility: Fort Garnish, Miami.
-See CNC.txt.
+See ../branches/cnc/CNC.txt.
 
 HOUND
 Established sister organization associated with the GCI founder/director. Further relationship and duties require confirmation.

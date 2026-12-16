@@ -72,11 +72,11 @@ The checkout record includes Unit ID, car, package, employee name(s), employee I
 Departments usually keep approximately 5–9 vehicles of the same model, rather than only one example of each model.
 The motorpool desk clerk is the point of issue. An in-universe joke suggests she might be persuaded to issue a requested service vehicle; this is not a formal authorization policy.
 Vehicle return, overdue-vehicle handling, and damage-inspection procedures remain to be specified.
-See UODMOTORPOOL.txt and UODMOTOR SPEC.txt.
+See Motorpool/UODMOTORPOOL.txt and Motorpool/UODMOTOR SPEC.txt.
 
 10. OPERATIONAL SYSTEMS
 UOD works with ClearLine CAD for unit roster/status, communications, dispatch, and incident logging.
-See ClearLine.txt.
+See ../../systems/ClearLine.txt.
 
 11. UNKNOWN / NOT TO INVENT
 Complete UOD command chart.

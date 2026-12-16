@@ -149,7 +149,7 @@ Do not invent exact flash patterns, phase definitions, color sequencing, or lega
 8. SPECIAL VEHICLE GROUPS
 AIU = Audi Interception Units.
 The Audi RS6 Avant is designated EXPERIMENTAL V12 PURSUIT.
-Specialized speed units exist; see UOD.txt.
+Specialized speed units exist; see ../UOD.txt.
 Do not assume every Audi is an AIU vehicle or that every fleet vehicle is assigned to patrol.
 
 9. ENGINEERING VALIDATION NOTE
