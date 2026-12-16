@@ -1,0 +1,78 @@
+CTRA — PAYGRADE REGISTER
+Status: User-confirmed master registry
+Authority: Gold, Project Owner
+
+1. MASTER STRUCTURE
+All CTRA branches use the same master paygrade structure, but individual branches may not use every prefix. Departmental titles and appointments are separate from CTRA paygrades. Branch/role applicability must be validated rather than assumed.
+
+2. PREFIXES
+IT = In-Training
+E = Enlisted
+NEO = Non-Enlisted Operations
+RE = Restricted designation; not a numbered paygrade ladder
+C = Command
+AS = Administration
+ASX = Administrative Executive
+
+3. NUMBERED REGISTRY — 47 NUMBERED GRADES
+
+IT — 3
+IT-01 — Applicant
+IT-02 — Recruit
+IT-03 — Advanced Trainee
+
+E — 9
+E-01 — Entry Enlisted
+E-02 through E-08 — Intermediate enlisted grades; exact titles not established in this file.
+E-09 — Distinguished Enlisted
+
+NEO — 9
+NEO-01 — Operational Specialist
+NEO-02 — Civil Junior Manager is a known Civil Branch appointment/title in a prior judicial procedure context; do not assume every NEO-02 has this title.
+NEO-02 through NEO-08 — Intermediate NEO grades; exact general titles not established in this file.
+NEO-09 — Senior Distinguished Advisor
+
+C — 10
+C-01 — Junior Command
+C-02 through C-09 — Intermediate command grades; exact titles not established in this file.
+C-10 — Agency Command
+
+AS — 10
+AS-01 — Administrative Assistant
+AS-02 through AS-09 — Intermediate administrative grades; exact titles not established in this file.
+AS-10 — Principal Administrative Director
+
+ASX — 6
+ASX-01 — Executive Associate
+ASX-02 through ASX-05 — Intermediate executive-administrative grades; exact titles not established in this file.
+ASX-06 — Principal Executive Director
+
+RE — RESTRICTED DESIGNATION
+RE is not numbered and is not a separate paygrade ladder. It is attached to eligible enlisted grades to indicate restricted-duty status (examples include E-04 RE through E-06 RE). ROD Operators receive RE.
+Do not represent RE as RE-01, RE-02, etc.
+
+4. TOTAL
+47 numbered grades plus the RE designation.
+
+5. BRANCH APPLICABILITY
+All branches share the master structure, but not every branch uses every prefix.
+Operator registration in UOD and Med Core uses E-01 through E-09, NEO-01 through NEO-09, and C-01 through C-10.
+RE is a restricted designation attached to eligible enlisted grades.
+Departmental appointments, job titles, and branch-specific positions are not automatically paygrades.
+
+6. CLEARLINE REGISTRATION DISTINCTION
+ClearLine dispatchers have no operator paygrade/rank and no operator callsign.
+Do not assign dispatcher ranks or callsigns.
+
+7. BENEFITS / COMPENSATION NOTES
+Previously established benefits include full healthcare, optical and dental coverage, vacation, retirement/pension concepts, and salaries described as substantially above ordinary equivalents.
+Vacation figures previously specified: up to 60 days, with 30 days for enlisted personnel. Exact accrual, progression, and caps require Gold's current confirmation.
+XPD receives an automatic +5% base bonus.
+Retirement benefits previously mentioned include Honorary Studious, an NEO upgrade in a chosen field, and VIGIL undercover federal protection. Exact eligibility and legal meaning require confirmation.
+Combat Points and Hearts are established benefit/progression concepts, but their mechanics are not specified here.
+
+8. IMPLEMENTATION RULES
+Validate branch, role, and paygrade combinations server-side.
+Do not infer a person's job title solely from their paygrade.
+Do not invent missing intermediate grade titles.
+Gold is final authority.
