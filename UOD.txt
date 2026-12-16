@@ -4,7 +4,8 @@ Authority: Gold, Project Owner
 
 1. IDENTITY
 UOD is an established CTRA operational branch and Gold's favorite branch.
-UOD personnel are called Operators.
+UOD operational personnel are called Operators.
+UOD also includes UOD Civil, which handles civil, administrative, and facility-support functions.
 
 2. SECTORS
 Established UOD sector identifiers:
@@ -27,11 +28,21 @@ A Sector Field Advisor is an established field-administration and on-field-super
 A prior Sector 309 example included supervision of 23 Operators, coordination of patrol responses, advising Operators, monitoring incidents, and overseeing routine field decisions. Treat the number 23 as that example's staffing context, not a universal sector staffing rule.
 Field Advisors may have supervisory radio/MDT and command-channel access in the established role context.
 
-5. TACTICAL CERTIFICATION
+5. UOD CIVIL
+UOD Civil handles civil and administrative support functions, including:
+- Processing.
+- Communications and coordination with municipal detention facilities.
+- Paperwork and records.
+- Civilian facility-support staffing and other civil staff needs, including cooks and accountants.
+
+At CTRA detention facilities, UOD Civil assists with staffing and administrative/support functions. SFOC retains command authority over the detention facility; UOD Civil does not command the facility.
+Do not assign UOD Civil custody command or security authority unless Gold explicitly establishes it.
+
+6. TACTICAL CERTIFICATION
 Tactical certification is an established qualification. A tactical-certified Uniformed Officer is identified on UOD vehicles by a small blue stripe beneath the UOD side decal.
 Specific qualification criteria and the full list of authorized equipment require confirmation.
 
-6. SPECIALIZED SPEED UNITS
+7. SPECIALIZED SPEED UNITS
 Speed units are established, with examples including:
 Speed-309
 Speed-220
@@ -40,17 +51,17 @@ Air-6
 Prior procedure references include a Field Command order for all speed-certified units to go SUPRA during a pursuit.
 Exact eligibility, equipment, limitations, and enforcement procedure need Gold's complete source specifications.
 
-7. AIU — AUDI INTERCEPTION UNITS
+8. AIU — AUDI INTERCEPTION UNITS
 AIU means Audi Interception Units.
 AIU deployment is not an ordinary unrestricted vehicle assignment. AETHER contacts the on-duty sector Field Advisor(s) to request deployment.
 Audi vehicles cannot be driven out of the vault without the required authorization process. The complete approval and release procedure must be confirmed by Gold before implementation.
 Prior records mention AIU-309 and AIU-312, but do not infer that these are the only AIU units.
 
-8. OPERATIONAL SYSTEMS
+9. OPERATIONAL SYSTEMS
 UOD works with ClearLine CAD for unit roster/status, communications, dispatch, and incident logging.
 See ClearLine.txt.
 
-9. UNKNOWN / NOT TO INVENT
+10. UNKNOWN / NOT TO INVENT
 Complete UOD command chart.
 All sector boundaries and geographic maps.
 Full patrol policy.
