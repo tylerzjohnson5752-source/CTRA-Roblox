@@ -1,0 +1,28 @@
+CTRA PROJECT — CANON RULES
+Authority: Gold, Project Owner
+
+1. Gold is the final authority on CTRA canon, game direction, features, and approvals.
+2. Preserve established names, titles, numbers, and terminology.
+3. Do not invent new branches, ranks, paygrades, sector codes, fleet vehicles, vehicle specifications, facility names, or official insignia.
+4. Distinguish established facts from proposals and unknown information.
+5. The current CTRA setting is a modern alternate-2034 United States. The older Heles / magic-city setting is outdated.
+6. X-00's personal name is classified. Only include it inside the authorized X-00 file.
+7. ClearLine sector codes must come from Gold's authorized allowlist.
+8. RE is a restricted designation attached to eligible enlisted grades, not a separate numbered ladder.
+9. Departmental appointments and job titles are distinct from agency-wide paygrades.
+10. Branch-specific personnel terminology must be preserved.
+11. Do not treat prior assistant suggestions as canon unless Gold approved them.
+12. If information is missing, mark it UNCONFIRMED and ask Gold rather than guessing.
+
+DOCUMENT STATUS LABELS
+ESTABLISHED — Confirmed canon.
+PROPOSED — Suggested, awaiting Gold's approval.
+UNCONFIRMED — Not established in available canon.
+CLASSIFIED — Restricted to authorized documentation.
+OBSOLETE — Superseded information; do not use as current canon.
+
+PROJECT TEAM
+Gold — Project Owner and final approval.
+Claude — Lead Developer; core map, movement, driving, NPCs, policing, flight, and essential infrastructure.
+Gemini — Visual Production Lead; locker, UIs, uniforms, accessories, weapon and vehicle assets/sprites.
+ChatGPT — Systems and Community Lead; CAD, AI dispatcher, TTS/STT, dispatch communication, combat system, lore documentation, community advising, update planning, and Discord development with Gold.
