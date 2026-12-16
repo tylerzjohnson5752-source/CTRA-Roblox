@@ -22,16 +22,29 @@ Authority: Gold, Project Owner
 The configurations above are the approved UOD motorpool designations. Preserve their wording. Do not infer additional configurations or equipment beyond what is explicitly listed.
 
 2. VEHICLE CHECKOUT
-UOD vehicles are checked out at the motorpool desk.
-Vehicles are issued through the desk rather than being permanently assigned to individual Operators.
-The desk clerk is known informally for potentially being persuaded to issue a requested service vehicle. This is a humorous in-universe detail, not a formal authorization rule or guaranteed service.
+UOD vehicles are checked out at the motorpool desk rather than being permanently assigned to individual Operators.
+The motorpool desk clerk is the point of issue. An in-universe joke suggests she might be persuaded to issue a requested service vehicle; this is not a formal authorization rule.
 
-The following checkout details are not yet specified:
-- Which personnel categories and paygrades may check out each vehicle.
-- Whether supervisor approval is required for special packages.
-- How a vehicle is checked out and returned in the records system.
-- Whether checkout records include unit ID, operator, sector, time, vehicle condition, fuel, and mileage.
-- Rules for damaged, overdue, or unreturned vehicles.
+CHECKOUT ELIGIBILITY
+- High-Speed vehicles: the person checking out the vehicle must be a member of the UOD Uniformed Speed Department.
+- Tactical Package vehicles: at least one occupant must be TAC-certified. The certified person may be the passenger; the driver does not have to personally hold certification if another occupant does.
+- The Audi RS6 Avant remains restricted to UOD Uniformed personnel with pursuit certification.
+
+CHECKOUT RECORD
+The motorpool checkout record includes:
+- Unit ID.
+- Car / vehicle.
+- Package.
+- Employee name(s).
+- Employee ID(s).
+- Rank(s).
+- License plate.
+- Checkout time.
+
+FLEET AVAILABILITY
+Departments usually maintain approximately 5–9 vehicles of the same model. This is a usual fleet-stock practice, not a universal fixed quantity for every model or department.
+
+Vehicle return, overdue-vehicle handling, and damage inspections have not yet been specified.
 
 3. PACKAGE AUTHORIZATION
 
@@ -90,12 +103,16 @@ Assignment:
 
 The Audi RS6 Avant's complete specialized pursuit configuration is documented in UODMOTOR SPEC.txt. Do not invent horsepower, torque, speed, acceleration, or other unprovided performance figures.
 
-5. UOD VEHICLE APPEARANCE
+5. STANDARD PACKAGE AND UOD VEHICLE APPEARANCE
+The Standard UOD Package includes the previously documented emergency-light placements and the UOD exterior identity.
+
 - Black body.
-- Gray accents.
-- Large "UOD" decals on both sides.
+- UOD emblem: a falcon with two chevrons beneath it.
 - Three-digit sector number.
-- Tactical-certified Uniformed Operator vehicles receive a small blue stripe beneath the UOD side decal.
+- High-Speed configurations: red stripe.
+- Tactical configurations: blue stripe.
+
+The stripe is a vehicle-configuration marking: red identifies High-Speed configuration and blue identifies Tactical configuration. The Tactical Package also requires at least one TAC-certified occupant while the vehicle is in use.
 
 6. EMERGENCY LIGHTING — GENERAL PLACEMENT
 
@@ -124,6 +141,7 @@ Established colors:
 
 Package-specific phase restrictions:
 - Tactical Package: Phase A ONLY.
+- Mercedes-Benz Command Package: Phase A ONLY.
 - Audi RS6 Avant Specialized Pursuit Configuration: Phase C ONLY.
 
 Do not invent exact flash patterns, phase definitions, color sequencing, or legal meanings. Those require Gold's specifications.
@@ -152,6 +170,6 @@ Exact lighting flash patterns.
 Interior equipment beyond Heated Seats where specified.
 Exact individual vehicle-to-unit assignments beyond the RS6 pursuit-certified assignment.
 Exact statewide placement of the 2–3 RS6 vehicles per state.
-Motorpool checkout eligibility, approval, return, and recordkeeping rules.
+Detailed vehicle return, overdue-vehicle handling, damage inspections, and any extra checkout-record fields beyond those listed above.
 
 Do not replace the approved lineup with generic police vehicle suggestions or add new makes/models without Gold's approval.
