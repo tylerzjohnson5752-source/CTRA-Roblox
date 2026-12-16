@@ -9,45 +9,67 @@ The repository is organized by project area so developers can find lore, systems
 ```text
 CTRA-Roblox/
 ├── README.md
-├── Backstory/                 # CTRA setting and history
+├── Backstory/
 │   └── Backstory.txt
-├── Branches/                  # Agency branch canon
+├── Branches/
 │   ├── Branches.txt
 │   ├── CNC/
 │   ├── Medical/
 │   └── UOD/
 │       ├── UOD.txt
 │       └── Motorpool/
-├── Paygrades/                 # Master paygrade registry
+├── Paygrades/
 │   └── Paygrades.txt
-├── Facilities/                # Bases, forts, installments, hospitals, detention
+├── Facilities/
 │   └── Facilities.txt
-├── Systems/                   # Feature references and implementation areas
+├── Systems/
 │   └── ClearLine/
 │       └── ClearLine.txt
-├── Scripts/                   # Roblox code
-│   ├── Server/
+├── Scripts/
 │   ├── Client/
+│   ├── Server/
 │   └── Shared/
-├── Map/                       # World layout and environment
-├── Models/                    # Reusable Roblox models
-├── UI/                        # Screens, HUDs, menus, components
-├── Assets/                    # Audio, images, textures, animations
-└── Documentation/             # Canon rules and documentation index
+├── Map/
+│   ├── Buildings/
+│   ├── Interiors/
+│   ├── Roads/
+│   └── Terrain/
+├── Models/
+│   ├── Buildings/
+│   ├── Characters/
+│   ├── Equipment/
+│   ├── Props/
+│   └── Vehicles/
+├── UI/
+│   ├── Components/
+│   └── Screens/
+├── Assets/
+│   ├── Animations/
+│   ├── Audio/
+│   ├── Images/
+│   └── Textures/
+└── Documentation/
     ├── CanonRules.txt
     └── README.md
 ```
 
-## Development folder responsibilities
+## Folder responsibilities
 
-- **Scripts/Server** — authoritative gameplay, permissions, validation, and persistence.
-- **Scripts/Client** — player input, camera, and client-only presentation.
-- **Scripts/Shared** — reusable modules, types, and shared configuration.
-- **Map** — terrain, roads, building placement, and interiors.
-- **Models** — vehicles, buildings, characters, equipment, and props.
-- **UI** — menus, HUDs, registration, locker, CAD, and reusable components.
-- **Assets** — audio, images, textures, and animations.
-- **Systems** — system-level documentation and planning, such as ClearLine.
+- **Backstory/** — CTRA setting and history.
+- **Branches/** — branch directory and branch-specific references.
+- **Paygrades/** — master agency paygrade registry.
+- **Facilities/** — bases, forts, installments, hospitals, and detention facilities.
+- **Systems/** — system-level references and planning, such as ClearLine.
+- **Scripts/Server/** — authoritative gameplay, permissions, validation, and persistence.
+- **Scripts/Client/** — player input, camera, and client-only presentation.
+- **Scripts/Shared/** — reusable modules, types, and shared configuration.
+- **Map/** — terrain, roads, building placement, and interiors.
+- **Models/** — reusable vehicles, buildings, characters, equipment, and props.
+- **UI/** — menus, HUDs, registration, locker, CAD, and reusable components.
+- **Assets/** — audio, images, textures, and animations.
+- **Documentation/** — canon rules and contributor reference.
+
+Folders with only a README or placeholder file are organizational scaffolding, not completed features.
 
 ## Start here
 
@@ -61,4 +83,6 @@ CTRA-Roblox/
 - [UOD Motorpool](Branches/UOD/Motorpool/UODMOTORPOOL.txt)
 - [ClearLine CAD](Systems/ClearLine/ClearLine.txt)
 
-Folders with only a README are placeholders for future work, not completed features. Gold is the final authority on CTRA canon and project approvals. Preserve established names, ranks, codes, permissions, and configurations. Mark missing information as unconfirmed instead of inventing it.
+## Canon authority
+
+Gold is the final authority on CTRA canon and project approvals. Preserve established names, ranks, branch responsibilities, sector codes, fleet configurations, and permissions. Missing information must remain marked as unconfirmed rather than being invented.
