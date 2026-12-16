@@ -47,6 +47,13 @@ DODGE HORNET ARMORED PACKAGE
 - Permanent armor package.
 - The package is locked/permanent and cannot be removed.
 
+MERCEDES-BENZ COMMAND PACKAGE
+Applies to both:
+- Mercedes-Benz GLE.
+- Mercedes-Benz S-Class.
+
+The Command Package is permanent. Its full contents are documented in UODMOTOR SPEC.txt.
+
 DODGE AND MERCEDES-BENZ PACKAGE PERMANENCE
 Special modification packages on Dodge and Mercedes-Benz vehicles are permanent:
 - Approved packages must remain installed.
@@ -54,14 +61,31 @@ Special modification packages on Dodge and Mercedes-Benz vehicles are permanent:
 - No modifications beyond those authorized in the fleet documentation are permitted.
 - Vehicles without special packages retain their documented standard configuration.
 
-3. UOD VEHICLE APPEARANCE
+3. AUDI RS6 AVANT — EXPERIMENTAL V12 PURSUIT
+The Audi RS6 Avant receives the CTRA Specialized Pursuit Configuration:
+- Custom V12 engine.
+- Twin superchargers / forced induction.
+- Hybrid nitrous installed.
+- Rear section removed.
+- One door.
+- No suspect compartment.
+- Emergency lighting: Phase C ONLY.
+- Siren: DENO ONLY.
+
+Assignment:
+- UOD Uniformed personnel who are pursuit-certified.
+- Fleet allocation: 2–3 vehicles per state.
+
+The Audi RS6 Avant's complete specialized pursuit configuration is documented in UODMOTOR SPEC.txt. Do not invent horsepower, torque, speed, acceleration, or other unprovided performance figures.
+
+4. UOD VEHICLE APPEARANCE
 - Black body.
 - Gray accents.
 - Large "UOD" decals on both sides.
 - Three-digit sector number.
 - Tactical-certified Uniformed Operator vehicles receive a small blue stripe beneath the UOD side decal.
 
-4. EMERGENCY LIGHTING — GENERAL PLACEMENT
+5. EMERGENCY LIGHTING — GENERAL PLACEMENT
 
 SUVs and trucks:
 - Under step-downs.
@@ -79,39 +103,42 @@ Sedans and other vehicles:
 - Windshields.
 - Atop the vehicle.
 
-5. LIGHT COLORS / PHASES
+6. LIGHT COLORS / PHASES
 Established colors:
 - Blue.
 - White.
 - Black, by phase.
 - Yellow/orange for traffic advisory.
 
-The Tactical Package has a specific restriction: Phase A lighting ONLY.
+Package-specific phase restrictions:
+- Tactical Package: Phase A ONLY.
+- Audi RS6 Avant Specialized Pursuit Configuration: Phase C ONLY.
+
 Do not invent exact flash patterns, phase definitions, color sequencing, or legal meanings. Those require Gold's specifications.
 
-6. SPECIAL VEHICLE GROUPS
+7. SPECIAL VEHICLE GROUPS
 AIU = Audi Interception Units.
 The Audi RS6 Avant is designated EXPERIMENTAL V12 PURSUIT.
 Specialized speed units exist; see UOD.txt.
 Do not assume every Audi is an AIU vehicle or that every fleet vehicle is assigned to patrol.
 
-7. ENGINEERING VALIDATION NOTE
+8. ENGINEERING VALIDATION NOTE
 The High-Speed Package combines performance modifications with additional exterior armor. The additional armor requires engineering validation for braking, handling, and crashworthiness, especially alongside the performance upgrades. Do not treat package implementation as complete without that validation.
 
-8. REMAINING UNCONFIRMED DETAILS
-Exact model years and production trims.
-Technical engine specifications beyond the stated Experimental V12 Pursuit designation.
-Horsepower, torque, top speed, acceleration, transmission, and drivetrain.
+9. REMAINING UNCONFIRMED DETAILS
+Exact model years and production trims, except where the RS6 configuration specifies custom V12.
+Horsepower, torque, top speed, acceleration, and other performance figures.
+Transmission and drivetrain details.
 Handling / suspension tuning.
 Vehicle health or damage values.
 Fuel capacity or consumption.
 Brake performance.
 Exact armor / ballistic protection specifications.
 Equipment storage.
-Radio / MDT hardware.
-Siren and horn configuration outside the package details documented in UODMOTOR SPEC.txt.
-Lightbar model or exact flash pattern.
+Radio / MDT hardware except where documented.
+Exact lighting flash patterns.
 Interior equipment beyond Heated Seats where specified.
-Exact individual vehicle-to-unit assignments.
+Exact individual vehicle-to-unit assignments beyond the RS6 pursuit-certified assignment.
+Exact statewide placement of the 2–3 RS6 vehicles per state.
 
 Do not replace the approved lineup with generic police vehicle suggestions or add new makes/models without Gold's approval.
