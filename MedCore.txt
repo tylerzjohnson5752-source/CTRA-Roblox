@@ -1,0 +1,57 @@
+CTRA MED CORE / MFC REFERENCE
+Status: Foundational canon reference
+Authority: Gold, Project Owner
+
+1. IDENTITY
+MFC is associated with CTRA's Medical Force.
+Med Core is an expansive medical organization, not merely a conventional ambulance service.
+
+2. ESTABLISHED COMPONENTS
+- Trauma.
+- ADV.
+- UMU.
+- SWORD Combative Medicine.
+
+UMU-830 is an established designation.
+
+3. MEDICAL PERSONNEL TERMINOLOGY
+Established Med Core role titles include:
+- Junior Paramedic.
+- Paramedic.
+- Senior Paramedic.
+- Advanced Paramedic.
+
+4. MEDICARE STATIONARY
+Medicare Stationary is a support function that supports and maintains Med Core facilities.
+Stationary role names include:
+- Nurses.
+- Charge Nurses.
+- Doctors.
+- Surgeons.
+- Receptionists.
+
+These are role names, not military-style ranks.
+
+5. CRISIS MANAGEMENT
+CM = Crisis Management.
+CMT = Crisis Management Team.
+
+Pediatric and Adult/Regular Psychiatry have separate Crisis Management structures and distinct rules.
+Terminology:
+- Adult ER staff distinguish "Pediatric CMT" and "Adult CMT".
+- Pediatric ER staff refer to their own team as "CMT" and the adult team as "Adult CMT".
+
+CMT employee types include:
+- CMO = Crisis Management Officer.
+- CMO is an NA with CM-related duties, as established in the user's prior specification. The full role details must be recovered from the dedicated CM reference before implementation.
+
+6. CLEARLINE
+Med Core dispatcher identity is "Med Central".
+The older "Med Control" designation is superseded.
+
+7. FACILITIES
+CTRA operates its own hospitals. Med Core has facility-support responsibilities through Medicare Stationary.
+Exact hospital names, locations, service levels, staffing, and clinical gameplay rules require Gold's specifications.
+
+8. CANON RULE
+Do not invent clinical protocols, medical ranks, facility names, or role permissions. Gold approves all additions.
