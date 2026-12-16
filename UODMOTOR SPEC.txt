@@ -1,0 +1,69 @@
+UOD MOTORPOOL — VEHICLE SPECIFICATIONS
+Status: Confirmed visual / equipment placement facts plus pending technical specifications
+Authority: Gold, Project Owner
+
+1. STANDARD UOD LIVERY
+Body: Black.
+Accents: Gray.
+Side markings: Large "UOD" decals on both sides.
+Sector marking: Three-digit sector number.
+Tactical-certified Uniformed Officer marking: Small blue stripe beneath the UOD decal.
+
+2. LIGHTING PLACEMENT
+
+SUVs and trucks:
+- Under step-downs.
+- Tailgate.
+- Grille.
+- License plate.
+- Under headlights.
+- Front windshield.
+- Rear windshield.
+- Above / inside windows.
+- Atop vehicle.
+
+Sedans and other vehicles:
+- Grille.
+- Mirrors.
+- Windshields.
+- Atop vehicle.
+
+3. LIGHT COLORS
+- Blue.
+- White.
+- Black by phase.
+- Yellow/orange traffic advisory.
+
+The terms "phase" and the listed colors are established. Exact phase definitions, flash sequences, activation controls, and vehicle-specific configurations are not specified in the available record.
+
+4. VEHICLE FAMILIES
+Ford Explorer; Ford F-150; all Dodge cars; Chevrolet Tahoe; RAM 1500; BMW X5; Mercedes-Benz GLE; Mercedes-Benz S-Class; Audi Avant.
+See UODMOTORPOOL.txt.
+
+5. AIU / AUDI RESTRICTIONS
+AIU means Audi Interception Units.
+AETHER requests deployment from the on-duty sector Field Advisor(s).
+Audi vehicles cannot be driven out of the vault without the required authorization.
+The full authorization, vault access, release, return, and logging procedure must be supplied by Gold. Do not implement an invented procedure.
+
+6. TECHNICAL SPECIFICATIONS NOT YET CONFIRMED
+Do not invent any of the following:
+- Model year or exact trim.
+- Engine / horsepower / torque.
+- Top speed or acceleration.
+- Transmission or drivetrain.
+- Handling / suspension tuning.
+- Vehicle health or damage values.
+- Fuel capacity or consumption.
+- Brake performance.
+- Armor or ballistic resistance.
+- Equipment storage.
+- Radio / MDT hardware.
+- Siren and horn configuration.
+- Lightbar model or exact flash pattern.
+- Interior equipment.
+- Vehicle-specific unit assignments.
+- Dodge model names.
+
+7. IMPLEMENTATION NOTE
+The Roblox vehicle system should keep vehicle data configurable so Gold can supply exact specifications later without rebuilding the entire driving framework.
