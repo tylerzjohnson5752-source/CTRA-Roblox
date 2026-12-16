@@ -5,7 +5,7 @@ Authority: Gold, Project Owner
 1. IDENTITY
 UOD is an established CTRA operational branch and Gold's favorite branch.
 UOD operational personnel are called Operators.
-UOD also includes UOD Civil, which handles civil, administrative, and facility-support functions.
+UOD also includes UOD Civil. UOD Civil personnel are formally classified as Non-Combative UOD Personnel, not as separate civilian employees.
 
 2. SECTORS
 Established UOD sector identifiers:
@@ -28,12 +28,15 @@ A Sector Field Advisor is an established field-administration and on-field-super
 A prior Sector 309 example included supervision of 23 Operators, coordination of patrol responses, advising Operators, monitoring incidents, and overseeing routine field decisions. Treat the number 23 as that example's staffing context, not a universal sector staffing rule.
 Field Advisors may have supervisory radio/MDT and command-channel access in the established role context.
 
-5. UOD CIVIL
+5. UOD CIVIL — NON-COMBATANT PERSONNEL
+UOD Civil personnel are classified as Non-Combative UOD Personnel.
+They remain UOD personnel; they are not a separate civilian employment category.
+
 UOD Civil handles civil and administrative support functions, including:
 - Processing.
 - Communications and coordination with municipal detention facilities.
 - Paperwork and records.
-- Civilian facility-support staffing and other civil staff needs, including cooks and accountants.
+- General civil staff needs and facility support, including cooks and accountants.
 
 At CTRA detention facilities, UOD Civil assists with staffing and administrative/support functions. SFOC retains command authority over the detention facility; UOD Civil does not command the facility.
 Do not assign UOD Civil custody command or security authority unless Gold explicitly establishes it.
