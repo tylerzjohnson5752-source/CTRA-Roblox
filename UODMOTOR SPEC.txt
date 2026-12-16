@@ -1,5 +1,5 @@
 UOD MOTORPOOL — VEHICLE SPECIFICATIONS
-Status: Confirmed visual / equipment placement facts and approved vehicle configurations
+Status: Confirmed livery, package contents, equipment placement, and package restrictions
 Authority: Gold, Project Owner
 
 1. STANDARD UOD LIVERY
@@ -7,9 +7,88 @@ Body: Black.
 Accents: Gray.
 Side markings: Large "UOD" decals on both sides.
 Sector marking: Three-digit sector number.
-Tactical-certified Uniformed Officer marking: Small blue stripe beneath the UOD decal.
+Tactical-certified Uniformed Operator marking: Small blue stripe beneath the UOD decal. This stripe identifies the operator's tactical certification and is not a general vehicle trim marking.
 
-2. APPROVED VEHICLE CONFIGURATIONS
+2. STANDARD UOD PACKAGE
+The Standard UOD Package is the baseline package referenced by the Tactical and Dodge Hornet Armored configurations.
+Its complete item-by-item contents are not enumerated in this file. Do not invent additional baseline equipment.
+
+3. TACTICAL PACKAGE
+
+EXCLUSIVE AUTHORIZATION
+Only TWO vehicles in the entire UOD fleet may receive the Tactical Package:
+- Ford Explorer — authorized.
+- Chevrolet Tahoe — authorized.
+- All other fleet vehicles — not authorized.
+
+PACKAGE CONTENTS
+The Tactical Package includes the Standard UOD Package plus the following documented configuration:
+
+| Modification | Configuration |
+| --- | --- |
+| Heavy armor | Installed |
+| Tinted windows | Installed |
+| Encrypted communications | Installed |
+| Ballistic-resistant tires | Installed |
+| Ballistic-resistant glass | Installed |
+| Full-body ballistic plating | Installed |
+| Door-activated underglow | Installed |
+| Command tablets | Included |
+| Sidearms | Included |
+| Emergency lighting | Phase A ONLY |
+| Sirens | All UOD sirens |
+
+Additional Tactical Package details:
+- Additional exterior armor is included.
+- A rifle mount is installed between the front seats.
+- A blue stripe beneath the UOD decal identifies a tactical-certified Uniformed Operator. The stripe denotes operator certification, not merely the vehicle package.
+
+Do not authorize the Tactical Package on any vehicle other than the Ford Explorer and Chevrolet Tahoe.
+
+4. HIGH-SPEED PACKAGE
+
+PACKAGE MODIFICATIONS
+| Modification | Configuration |
+| --- | --- |
+| Supercharger | Installed |
+| Nitro | Installed |
+| Extra exterior armor | Installed |
+| Suspect compartment | Omitted; no suspect compartment |
+| Lightweight carbon | Removed from package; not authorized |
+
+AUTHORIZED VEHICLES AND REMOVABILITY
+| Vehicle | High-Speed Package |
+| --- | --- |
+| Dodge Charger | Permanent |
+| Dodge Challenger | Permanent |
+| BMW X5 | Removable |
+
+BMW X5 exception:
+- Standard UOD equipment remains installed.
+- Suspect-compartment equipment is omitted while the High-Speed Package is fitted.
+- The High-Speed Package itself is removable on the BMW X5.
+
+ENGINEERING VALIDATION
+The additional exterior armor requires engineering validation for braking, handling, and crashworthiness, especially alongside the High-Speed Package's performance upgrades. This validation is a required design consideration; do not assume the handling and safety implications are resolved merely because the package is listed as authorized.
+
+5. DODGE HORNET — PERMANENT ARMORED PACKAGE
+The Dodge Hornet receives:
+- Standard UOD Package.
+- Additional exterior armor.
+- Permanent armor package.
+
+The Dodge Hornet's armor package is locked/permanent and cannot be removed.
+
+6. DODGE AND MERCEDES-BENZ — PACKAGE PERMANENCE
+Special modification packages on Dodge and Mercedes-Benz vehicles are permanent.
+- Approved special packages must remain installed.
+- Special packages cannot be removed.
+- No modifications beyond those authorized in the fleet documentation are permitted.
+- Vehicles without special packages retain their documented standard configuration.
+
+This permanence rule does not authorize inventing package contents for the Mercedes-Benz GLE or Mercedes-Benz S-Class Command configurations. Their exact Command package contents remain to be documented.
+
+7. APPROVED VEHICLE CONFIGURATIONS
 
 | Vehicle | Configuration |
 | --- | --- |
@@ -18,7 +97,7 @@ Tactical-certified Uniformed Officer marking: Small blue stripe beneath the UOD 
 | Dodge Charger | High-Speed |
 | Dodge Durango | Standard |
 | Dodge Challenger | High-Speed |
-| Dodge Hornet | Additional Armor |
+| Dodge Hornet | Additional Armor / Permanent Armored Package |
 | Chevrolet Tahoe | Standard / Tactical |
 | RAM 1500 | Additional Armor & Heated Seats |
 | BMW X5 | High-Speed |
@@ -26,9 +105,7 @@ Tactical-certified Uniformed Officer marking: Small blue stripe beneath the UOD 
 | Mercedes-Benz S-Class | Command |
 | Audi RS6 Avant | EXPERIMENTAL V12 PURSUIT |
 
-These are approved configuration labels. Do not infer specifications that are not stated by the labels. In particular, EXPERIMENTAL V12 PURSUIT is the designation for the Audi RS6 Avant; its detailed engine and performance figures remain unspecified.
-
-3. LIGHTING PLACEMENT
+8. EMERGENCY LIGHTING PLACEMENT
 
 SUVs and trucks:
 - Under step-downs.
@@ -47,38 +124,39 @@ Sedans and other vehicles:
 - Windshields.
 - Atop vehicle.
 
-4. LIGHT COLORS
+9. LIGHT COLORS
 - Blue.
 - White.
 - Black by phase.
 - Yellow/orange traffic advisory.
 
-The terms "phase" and the listed colors are established. Exact phase definitions, flash sequences, activation controls, and vehicle-specific configurations are not specified in the available record.
+The Tactical Package has the specific Phase A ONLY lighting restriction.
+The terms "phase" and the listed colors are established. Exact phase definitions, flash sequences, activation controls, and vehicle-specific configurations outside the Tactical restriction are not specified in the available record.
 
-5. AIU / AUDI RESTRICTIONS
+10. AIU / AUDI RESTRICTIONS
 AIU means Audi Interception Units.
 AETHER requests deployment from the on-duty sector Field Advisor(s).
 Audi vehicles cannot be driven out of the vault without the required authorization.
 The Audi RS6 Avant has the designated configuration EXPERIMENTAL V12 PURSUIT.
 The full authorization, vault access, release, return, and logging procedure must be supplied by Gold. Do not implement an invented procedure.
 
-6. TECHNICAL SPECIFICATIONS NOT YET CONFIRMED
+11. TECHNICAL SPECIFICATIONS NOT YET CONFIRMED
 Do not invent any of the following:
 - Model year or exact production trim.
 - Engine / horsepower / torque details beyond the RS6 Avant's stated Experimental V12 Pursuit designation.
-- Top speed or acceleration.
+- Exact top speed or acceleration.
 - Transmission or drivetrain.
 - Handling / suspension tuning.
 - Vehicle health or damage values.
 - Fuel capacity or consumption.
-- Brake performance.
-- Exact armor or ballistic resistance.
+- Exact brake performance.
+- Exact armor or ballistic resistance specifications.
 - Equipment storage.
-- Radio / MDT hardware.
-- Siren and horn configuration.
-- Lightbar model or exact flash pattern.
-- Interior equipment beyond Heated Seats where listed.
+- Radio / MDT hardware beyond encrypted communications and command tablets noted for the Tactical Package.
+- Siren hardware details beyond the Tactical Package's inclusion of all UOD sirens.
+- Lightbar model or exact flash patterns.
+- Interior equipment beyond Heated Seats where listed and the Tactical rifle mount between the front seats.
 - Vehicle-specific unit assignments.
 
-7. IMPLEMENTATION NOTE
-The Roblox vehicle system should keep vehicle data configurable so Gold can supply exact specifications later without rebuilding the entire driving framework.
+12. IMPLEMENTATION NOTE
+The Roblox vehicle system should keep vehicle data configurable so Gold can supply exact specifications later without rebuilding the entire driving framework. Enforce package authorization, package contents, removability, and permanence separately from the vehicle's base model configuration.
