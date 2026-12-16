@@ -1,0 +1,76 @@
+UOD MOTORPOOL — FLEET REGISTER
+Status: User-confirmed vehicle lineup; assignment details partly unconfirmed
+Authority: Gold, Project Owner
+
+1. FINAL UOD FLEET LINEUP
+The following vehicle makes / model families are part of the established UOD fleet:
+
+FORD
+- Ford Explorer
+- Ford F-150
+
+DODGE
+- All Dodge cars (the exact model list is not specified in this reference).
+
+CHEVROLET
+- Chevrolet Tahoe
+
+RAM
+- RAM 1500
+
+BMW
+- BMW X5
+
+MERCEDES-BENZ
+- Mercedes-Benz GLE
+- Mercedes-Benz S-Class
+
+AUDI
+- Audi Avant (exact model / trim not specified here).
+- Audi vehicles are also associated with the AIU — Audi Interception Units.
+
+IMPORTANT:
+This is the confirmed fleet lineup. Do not replace it with generic police vehicle suggestions or add new makes/models.
+Exact model years, trims, engine packages, performance specifications, and individual vehicle assignments are not confirmed in this file.
+
+2. UOD VEHICLE APPEARANCE
+- Black body.
+- Gray accents.
+- Large "UOD" decals on both sides.
+- Three-digit sector number.
+- Tactical-certified Uniformed Officer vehicles receive a small blue stripe beneath the UOD side decal.
+
+3. EMERGENCY LIGHTING
+SUVs and trucks:
+- Under step-downs.
+- Tailgate.
+- Grille.
+- License plate.
+- Under headlights.
+- Front and rear windshields.
+- Above / inside windows.
+- Atop the vehicle.
+
+Sedans and other vehicles:
+- Grille.
+- Mirrors.
+- Windshields.
+- Atop the vehicle.
+
+4. LIGHT COLORS / PHASES
+Established colors:
+- Blue.
+- White.
+- Black, by phase.
+- Yellow/orange for traffic advisory.
+
+Do not invent exact flash patterns, phase definitions, color sequencing, or legal meanings. Those require Gold's specifications.
+
+5. SPECIAL VEHICLE GROUPS
+AIU = Audi Interception Units.
+Specialized speed units exist; see UOD.txt.
+Do not assume every Audi is an AIU vehicle or that every fleet vehicle is assigned to patrol.
+
+6. MISSING ASSIGNMENTS
+The exact Dodge models and the role of each vehicle model are not fully recorded here.
+Do not assign vehicle models to patrol, traffic, tactical, supervisor, command, or special roles unless Gold confirms the mapping.
