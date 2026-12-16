@@ -10,7 +10,7 @@ Sector marking: Three-digit sector number.
 Tactical-certified Uniformed Operator marking: Small blue stripe beneath the UOD decal. This stripe identifies the operator's tactical certification and is not a general vehicle trim marking.
 
 2. STANDARD UOD PACKAGE
-The Standard UOD Package is the baseline package referenced by the Tactical and Dodge Hornet Armored configurations.
+The Standard UOD Package is the baseline package referenced by the Tactical, Dodge Hornet Armored, and Mercedes-Benz Command configurations.
 Its complete item-by-item contents are not enumerated in this file. Do not invent additional baseline equipment.
 
 3. TACTICAL PACKAGE
@@ -79,16 +79,62 @@ The Dodge Hornet receives:
 
 The Dodge Hornet's armor package is locked/permanent and cannot be removed.
 
-6. DODGE AND MERCEDES-BENZ — PACKAGE PERMANENCE
+6. MERCEDES-BENZ COMMAND PACKAGE
+
+APPLICABILITY
+The same Command Package applies to BOTH:
+- Mercedes-Benz GLE.
+- Mercedes-Benz S-Class.
+
+PACKAGE CONTENTS
+| Modification | Configuration |
+| --- | --- |
+| Heavy armor | Installed |
+| Tinted windows | Installed |
+| Encrypted communications | Installed |
+| Ballistic-resistant tires | Installed |
+| Ballistic-resistant glass | Installed |
+| Full-body ballistic plating | Installed |
+| Door-activated underglow | Installed |
+| Command tablets | Included |
+| Sidearms | Included |
+| Emergency lighting | Phase A ONLY |
+| Sirens | All UOD sirens |
+
+The Mercedes-Benz Command Package is permanent under the Dodge and Mercedes-Benz package permanence rule. Approved special modifications must remain installed; they cannot be removed. No modifications beyond those authorized in fleet documentation are permitted.
+
+7. DODGE AND MERCEDES-BENZ — PACKAGE PERMANENCE
 Special modification packages on Dodge and Mercedes-Benz vehicles are permanent.
 - Approved special packages must remain installed.
 - Special packages cannot be removed.
 - No modifications beyond those authorized in the fleet documentation are permitted.
 - Vehicles without special packages retain their documented standard configuration.
 
-This permanence rule does not authorize inventing package contents for the Mercedes-Benz GLE or Mercedes-Benz S-Class Command configurations. Their exact Command package contents remain to be documented.
+8. AUDI RS6 AVANT — EXPERIMENTAL V12 PURSUIT CONFIGURATION
 
-7. APPROVED VEHICLE CONFIGURATIONS
+IDENTITY AND ASSIGNMENT
+Vehicle: Audi RS6 Avant.
+CTRA designation: EXPERIMENTAL V12 PURSUIT.
+Assignment: UOD Uniformed personnel who are pursuit-certified.
+Fleet allocation: 2–3 vehicles per state.
+
+SPECIALIZED PURSUIT CONFIGURATION
+| Component | CTRA Modification |
+| --- | --- |
+| Engine | Custom V12 |
+| Forced induction | Twin superchargers |
+| Powertrain | Hybrid |
+| Nitrous | Installed |
+| Rear section | Removed |
+| Doors | ONE |
+| Suspect compartment | None |
+| Emergency lighting | PHASE C ONLY |
+| Siren | DENO ONLY |
+
+The Audi RS6 Avant's custom V12, twin superchargers, hybrid powertrain, and nitrous are the approved configuration description. No horsepower, torque, top speed, acceleration, transmission, or other precise performance figures have been supplied; do not invent them.
+The vehicle is assigned to UOD Uniformed personnel with pursuit certification. Do not treat general UOD personnel as automatically eligible.
+
+9. APPROVED VEHICLE CONFIGURATIONS
 
 | Vehicle | Configuration |
 | --- | --- |
@@ -105,7 +151,7 @@ This permanence rule does not authorize inventing package contents for the Merce
 | Mercedes-Benz S-Class | Command |
 | Audi RS6 Avant | EXPERIMENTAL V12 PURSUIT |
 
-8. EMERGENCY LIGHTING PLACEMENT
+10. EMERGENCY LIGHTING PLACEMENT — GENERAL
 
 SUVs and trucks:
 - Under step-downs.
@@ -124,39 +170,43 @@ Sedans and other vehicles:
 - Windshields.
 - Atop vehicle.
 
-9. LIGHT COLORS
+11. LIGHT COLORS
 - Blue.
 - White.
 - Black by phase.
 - Yellow/orange traffic advisory.
 
-The Tactical Package has the specific Phase A ONLY lighting restriction.
-The terms "phase" and the listed colors are established. Exact phase definitions, flash sequences, activation controls, and vehicle-specific configurations outside the Tactical restriction are not specified in the available record.
+Package-specific phase restrictions:
+- Tactical Package: Phase A ONLY.
+- Mercedes-Benz Command Package: Phase A ONLY.
+- Audi RS6 Avant Experimental V12 Pursuit: Phase C ONLY.
 
-10. AIU / AUDI RESTRICTIONS
+The terms "phase" and the listed colors are established. Exact phase definitions, flash sequences, activation controls, and vehicle-specific configurations outside the stated restrictions are not specified in the available record.
+
+12. AIU / AUDI RESTRICTIONS
 AIU means Audi Interception Units.
 AETHER requests deployment from the on-duty sector Field Advisor(s).
 Audi vehicles cannot be driven out of the vault without the required authorization.
-The Audi RS6 Avant has the designated configuration EXPERIMENTAL V12 PURSUIT.
+The Audi RS6 Avant has the designated configuration EXPERIMENTAL V12 PURSUIT and is assigned to UOD Uniformed personnel with pursuit certification.
 The full authorization, vault access, release, return, and logging procedure must be supplied by Gold. Do not implement an invented procedure.
 
-11. TECHNICAL SPECIFICATIONS NOT YET CONFIRMED
+13. TECHNICAL SPECIFICATIONS NOT YET CONFIRMED
 Do not invent any of the following:
 - Model year or exact production trim.
-- Engine / horsepower / torque details beyond the RS6 Avant's stated Experimental V12 Pursuit designation.
-- Exact top speed or acceleration.
-- Transmission or drivetrain.
+- Exact horsepower, torque, top speed, acceleration, or other performance figures for any vehicle.
+- Detailed internal design or output specifications for the Audi RS6 Avant's custom V12, twin superchargers, hybrid system, or nitrous.
+- Transmission and drivetrain details.
 - Handling / suspension tuning.
 - Vehicle health or damage values.
 - Fuel capacity or consumption.
 - Exact brake performance.
 - Exact armor or ballistic resistance specifications.
 - Equipment storage.
-- Radio / MDT hardware beyond encrypted communications and command tablets noted for the Tactical Package.
-- Siren hardware details beyond the Tactical Package's inclusion of all UOD sirens.
+- Radio / MDT hardware beyond encrypted communications and command tablets noted for Tactical and Command packages.
+- Siren hardware details beyond the documented package-specific siren inclusions.
 - Lightbar model or exact flash patterns.
 - Interior equipment beyond Heated Seats where listed and the Tactical rifle mount between the front seats.
-- Vehicle-specific unit assignments.
+- Exact individual vehicle-to-unit assignments beyond the RS6 pursuit-certified assignment and stated per-state allocation.
 
-12. IMPLEMENTATION NOTE
-The Roblox vehicle system should keep vehicle data configurable so Gold can supply exact specifications later without rebuilding the entire driving framework. Enforce package authorization, package contents, removability, and permanence separately from the vehicle's base model configuration.
+14. IMPLEMENTATION NOTE
+The Roblox vehicle system should keep vehicle data configurable so Gold can supply exact specifications later without rebuilding the entire driving framework. Enforce package authorization, package contents, removability, permanence, pursuit-certification assignment, and emergency-lighting/siren restrictions separately from the vehicle's base model configuration.
