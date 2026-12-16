@@ -1,0 +1,69 @@
+CLEARLINE CAD — REFERENCE
+Status: Foundational canon reference
+Authority: Gold, Project Owner
+
+1. IDENTITY
+ClearLine is CTRA's established Computer-Aided Dispatch (CAD) system.
+
+2. KNOWN FEATURES
+The existing ClearLine implementation includes:
+- Unit roster and status.
+- Panic calls.
+- OPK logs.
+- Exert logs.
+- Supra logs.
+- Dispatch voice toggle.
+- Audio queue.
+- Panic tone.
+
+The project has an existing Android APK and web-based implementation. The APK is the authoritative recovered artifact from the CTRA test bench; earlier ZIP concept builds are unrelated and must not be treated as its source.
+
+3. DISPATCH IDENTITIES
+- UOD Central — UOD dispatcher identity.
+- Med Central — Med Core dispatcher identity.
+Dispatchers have no operator paygrade/rank and no operator callsign.
+"Med Control" is an obsolete designation; use "Med Central".
+
+4. SECTOR MASTER KEY
+Format: SSCC
+- SS = state / jurisdiction prefix.
+- CC = city / area identifier.
+
+Official prefixes:
+20 = Georgia.
+12 = Washington, D.C.
+15 = Florida.
+
+Example:
+2077 = Atlanta.
+
+The complete city/area allowlist was supplied by Gold in prior ClearLine discussions. Only use that exact allowlist. Never invent sector codes.
+
+5. OPERATOR REGISTRATION
+Role selection first.
+Operator branch choices include UOD and Med Core.
+Then select authorized sector.
+Then select permitted paygrade.
+Server validates sector and paygrade and assigns the rank.
+
+Authorized operator paygrades for UOD and Med Core:
+- E-01 through E-09.
+- NEO-01 through NEO-09.
+- C-01 through C-10.
+
+6. CALLSIGN FORMAT
+UOD: UOD-(two random digits + final sector digit).
+Med Core: UMU-(two random digits + final sector digit).
+
+7. UNIT IDENTIFICATION
+UOD unit IDs are unique three-digit identifiers.
+Known callsign convention: unit ID plus sector's final digit, e.g. 214-9.
+Keep the unit ID and sector code as separate data fields.
+
+8. FUTURE ROBLOX INTEGRATION
+ChatGPT is assigned CAD and AI dispatch system design/implementation, including TTS/STT and dispatch communication.
+Claude owns core game architecture and must expose stable unit, player, vehicle, and incident interfaces.
+Gemini owns visual UI production and should coordinate CAD/dispatch visual requirements with ChatGPT.
+
+9. SERVER AUTHORITY
+Registration, sector authorization, paygrade validation, unit identity, and restricted access must be validated server-side. Client UI must not be trusted as the source of authorization.
