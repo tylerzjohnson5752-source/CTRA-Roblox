@@ -2,50 +2,63 @@
 
 **Central Tactical Regulation Agency | Roblox Roleplay Development**
 
-This repository is the shared project reference for CTRA's Roblox roleplay development. It contains the current agency lore, organizational references, branch documentation, systems notes, and approved UOD vehicle specifications.
+The repository is organized by project area so developers can find lore, systems, scripts, world content, models, interface work, and assets without digging through one giant folder.
 
-## Start here
-
-- **[Documentation index](docs/README.md)** — the full document map and guidance for using the references.
-- **[Canon rules](docs/governance/CanonRules.txt)** — authority, terminology, and rules for handling confirmed versus unconfirmed information.
-
-## Repository layout
+## Project tree
 
 ```text
 CTRA-Roblox/
 ├── README.md
-└── docs/
-    ├── README.md
-    ├── branches/
-    │   ├── cnc/
-    │   │   └── CNC.txt
-    │   ├── medical/
-    │   │   └── MedCore.txt
-    │   └── uod/
-    │       ├── UOD.txt
-    │       └── motorpool/
-    │           ├── UODMOTORPOOL.txt
-    │           └── UODMOTOR SPEC.txt
-    ├── facilities/
-    │   └── Facilities.txt
-    ├── governance/
-    │   └── CanonRules.txt
-    ├── lore/
-    │   └── Backstory.txt
-    ├── organization/
-    │   ├── Branches.txt
-    │   └── Paygrades.txt
-    └── systems/
-        └── ClearLine.txt
+├── Backstory/                 # CTRA setting and history
+│   └── Backstory.txt
+├── Branches/                  # Agency branch canon
+│   ├── Branches.txt
+│   ├── CNC/
+│   ├── Medical/
+│   └── UOD/
+│       ├── UOD.txt
+│       └── Motorpool/
+├── Paygrades/                 # Master paygrade registry
+│   └── Paygrades.txt
+├── Facilities/                # Bases, forts, installments, hospitals, detention
+│   └── Facilities.txt
+├── Systems/                   # Feature references and implementation areas
+│   └── ClearLine/
+│       └── ClearLine.txt
+├── Scripts/                   # Roblox code
+│   ├── Server/
+│   ├── Client/
+│   └── Shared/
+├── Map/                       # World layout and environment
+├── Models/                    # Reusable Roblox models
+├── UI/                        # Screens, HUDs, menus, components
+├── Assets/                    # Audio, images, textures, animations
+└── Documentation/             # Canon rules and documentation index
+    ├── CanonRules.txt
+    └── README.md
 ```
 
-## Working rules
+## Development folder responsibilities
 
-1. Treat the documentation as the current project reference.
-2. Gold is the final authority on CTRA canon and project approvals.
-3. Preserve established names, paygrades, sector codes, vehicle models, and package restrictions.
-4. Do not turn proposals or unconfirmed details into canon.
-5. When a specification is missing, leave it clearly marked as unconfirmed rather than inventing a value.
-6. When moving or renaming a document, update the documentation index and any cross-references in the same change.
+- **Scripts/Server** — authoritative gameplay, permissions, validation, and persistence.
+- **Scripts/Client** — player input, camera, and client-only presentation.
+- **Scripts/Shared** — reusable modules, types, and shared configuration.
+- **Map** — terrain, roads, building placement, and interiors.
+- **Models** — vehicles, buildings, characters, equipment, and props.
+- **UI** — menus, HUDs, registration, locker, CAD, and reusable components.
+- **Assets** — audio, images, textures, and animations.
+- **Systems** — system-level documentation and planning, such as ClearLine.
 
-For document-specific links and descriptions, use the [documentation index](docs/README.md).
+## Start here
+
+- [Documentation index](Documentation/README.md)
+- [Canon rules](Documentation/CanonRules.txt)
+- [Backstory](Backstory/Backstory.txt)
+- [Branch directory](Branches/Branches.txt)
+- [Paygrades](Paygrades/Paygrades.txt)
+- [Facilities](Facilities/Facilities.txt)
+- [UOD](Branches/UOD/UOD.txt)
+- [UOD Motorpool](Branches/UOD/Motorpool/UODMOTORPOOL.txt)
+- [ClearLine CAD](Systems/ClearLine/ClearLine.txt)
+
+Folders with only a README are placeholders for future work, not completed features. Gold is the final authority on CTRA canon and project approvals. Preserve established names, ranks, codes, permissions, and configurations. Mark missing information as unconfirmed instead of inventing it.
