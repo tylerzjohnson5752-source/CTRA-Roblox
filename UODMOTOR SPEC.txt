@@ -1,5 +1,5 @@
 UOD MOTORPOOL — VEHICLE SPECIFICATIONS
-Status: Confirmed visual / equipment placement facts plus pending technical specifications
+Status: Confirmed visual / equipment placement facts and approved vehicle configurations
 Authority: Gold, Project Owner
 
 1. STANDARD UOD LIVERY
@@ -9,7 +9,26 @@ Side markings: Large "UOD" decals on both sides.
 Sector marking: Three-digit sector number.
 Tactical-certified Uniformed Officer marking: Small blue stripe beneath the UOD decal.
 
-2. LIGHTING PLACEMENT
+2. APPROVED VEHICLE CONFIGURATIONS
+
+| Vehicle | Configuration |
+| --- | --- |
+| Ford Explorer | Standard / Tactical |
+| Ford F-150 | Standard / Optional Armor & Heated Seats |
+| Dodge Charger | High-Speed |
+| Dodge Durango | Standard |
+| Dodge Challenger | High-Speed |
+| Dodge Hornet | Additional Armor |
+| Chevrolet Tahoe | Standard / Tactical |
+| RAM 1500 | Additional Armor & Heated Seats |
+| BMW X5 | High-Speed |
+| Mercedes-Benz GLE | Command |
+| Mercedes-Benz S-Class | Command |
+| Audi RS6 Avant | EXPERIMENTAL V12 PURSUIT |
+
+These are approved configuration labels. Do not infer specifications that are not stated by the labels. In particular, EXPERIMENTAL V12 PURSUIT is the designation for the Audi RS6 Avant; its detailed engine and performance figures remain unspecified.
+
+3. LIGHTING PLACEMENT
 
 SUVs and trucks:
 - Under step-downs.
@@ -28,7 +47,7 @@ Sedans and other vehicles:
 - Windshields.
 - Atop vehicle.
 
-3. LIGHT COLORS
+4. LIGHT COLORS
 - Blue.
 - White.
 - Black by phase.
@@ -36,34 +55,30 @@ Sedans and other vehicles:
 
 The terms "phase" and the listed colors are established. Exact phase definitions, flash sequences, activation controls, and vehicle-specific configurations are not specified in the available record.
 
-4. VEHICLE FAMILIES
-Ford Explorer; Ford F-150; all Dodge cars; Chevrolet Tahoe; RAM 1500; BMW X5; Mercedes-Benz GLE; Mercedes-Benz S-Class; Audi Avant.
-See UODMOTORPOOL.txt.
-
 5. AIU / AUDI RESTRICTIONS
 AIU means Audi Interception Units.
 AETHER requests deployment from the on-duty sector Field Advisor(s).
 Audi vehicles cannot be driven out of the vault without the required authorization.
+The Audi RS6 Avant has the designated configuration EXPERIMENTAL V12 PURSUIT.
 The full authorization, vault access, release, return, and logging procedure must be supplied by Gold. Do not implement an invented procedure.
 
 6. TECHNICAL SPECIFICATIONS NOT YET CONFIRMED
 Do not invent any of the following:
-- Model year or exact trim.
-- Engine / horsepower / torque.
+- Model year or exact production trim.
+- Engine / horsepower / torque details beyond the RS6 Avant's stated Experimental V12 Pursuit designation.
 - Top speed or acceleration.
 - Transmission or drivetrain.
 - Handling / suspension tuning.
 - Vehicle health or damage values.
 - Fuel capacity or consumption.
 - Brake performance.
-- Armor or ballistic resistance.
+- Exact armor or ballistic resistance.
 - Equipment storage.
 - Radio / MDT hardware.
 - Siren and horn configuration.
 - Lightbar model or exact flash pattern.
-- Interior equipment.
+- Interior equipment beyond Heated Seats where listed.
 - Vehicle-specific unit assignments.
-- Dodge model names.
 
 7. IMPLEMENTATION NOTE
 The Roblox vehicle system should keep vehicle data configurable so Gold can supply exact specifications later without rebuilding the entire driving framework.
