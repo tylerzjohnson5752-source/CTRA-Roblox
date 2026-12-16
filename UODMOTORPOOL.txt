@@ -1,37 +1,25 @@
 UOD MOTORPOOL — FLEET REGISTER
-Status: User-confirmed vehicle lineup; assignment details partly unconfirmed
+Status: User-confirmed vehicle lineup and configurations
 Authority: Gold, Project Owner
 
-1. FINAL UOD FLEET LINEUP
-The following vehicle makes / model families are part of the established UOD fleet:
+1. AUTHORIZED UOD FLEET
 
-FORD
-- Ford Explorer
-- Ford F-150
+| Vehicle | Configuration |
+| --- | --- |
+| Ford Explorer | Standard / Tactical |
+| Ford F-150 | Standard / Optional Armor & Heated Seats |
+| Dodge Charger | High-Speed |
+| Dodge Durango | Standard |
+| Dodge Challenger | High-Speed |
+| Dodge Hornet | Additional Armor |
+| Chevrolet Tahoe | Standard / Tactical |
+| RAM 1500 | Additional Armor & Heated Seats |
+| BMW X5 | High-Speed |
+| Mercedes-Benz GLE | Command |
+| Mercedes-Benz S-Class | Command |
+| Audi RS6 Avant | EXPERIMENTAL V12 PURSUIT |
 
-DODGE
-- All Dodge cars (the exact model list is not specified in this reference).
-
-CHEVROLET
-- Chevrolet Tahoe
-
-RAM
-- RAM 1500
-
-BMW
-- BMW X5
-
-MERCEDES-BENZ
-- Mercedes-Benz GLE
-- Mercedes-Benz S-Class
-
-AUDI
-- Audi Avant (exact model / trim not specified here).
-- Audi vehicles are also associated with the AIU — Audi Interception Units.
-
-IMPORTANT:
-This is the confirmed fleet lineup. Do not replace it with generic police vehicle suggestions or add new makes/models.
-Exact model years, trims, engine packages, performance specifications, and individual vehicle assignments are not confirmed in this file.
+The configurations above are the approved UOD motorpool designations. Preserve their wording. Do not infer additional configurations or equipment beyond what is explicitly listed.
 
 2. UOD VEHICLE APPEARANCE
 - Black body.
@@ -41,6 +29,7 @@ Exact model years, trims, engine packages, performance specifications, and indiv
 - Tactical-certified Uniformed Officer vehicles receive a small blue stripe beneath the UOD side decal.
 
 3. EMERGENCY LIGHTING
+
 SUVs and trucks:
 - Under step-downs.
 - Tailgate.
@@ -68,9 +57,24 @@ Do not invent exact flash patterns, phase definitions, color sequencing, or lega
 
 5. SPECIAL VEHICLE GROUPS
 AIU = Audi Interception Units.
+The Audi RS6 Avant is designated EXPERIMENTAL V12 PURSUIT.
 Specialized speed units exist; see UOD.txt.
 Do not assume every Audi is an AIU vehicle or that every fleet vehicle is assigned to patrol.
 
-6. MISSING ASSIGNMENTS
-The exact Dodge models and the role of each vehicle model are not fully recorded here.
-Do not assign vehicle models to patrol, traffic, tactical, supervisor, command, or special roles unless Gold confirms the mapping.
+6. REMAINING UNCONFIRMED DETAILS
+Exact model years and production trims.
+Technical engine specifications beyond the stated Experimental V12 Pursuit designation.
+Horsepower, torque, top speed, acceleration, transmission, and drivetrain.
+Handling / suspension tuning.
+Vehicle health or damage values.
+Fuel capacity or consumption.
+Brake performance.
+Exact armor / ballistic protection specifications for configurations marked Tactical, Optional Armor, or Additional Armor.
+Equipment storage.
+Radio / MDT hardware.
+Siren and horn configuration.
+Lightbar model or exact flash pattern.
+Interior equipment beyond Heated Seats where specified.
+Exact individual vehicle-to-unit assignments.
+
+Do not replace the approved lineup with generic police vehicle suggestions or add new makes/models without Gold's approval.
