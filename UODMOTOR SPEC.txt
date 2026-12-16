@@ -2,16 +2,24 @@ UOD MOTORPOOL — VEHICLE SPECIFICATIONS
 Status: Confirmed livery, package contents, equipment placement, and package restrictions
 Authority: Gold, Project Owner
 
-1. STANDARD UOD LIVERY
+1. STANDARD UOD LIVERY AND EMBLEM
 Body: Black.
-Accents: Gray.
-Side markings: Large "UOD" decals on both sides.
+UOD emblem: A falcon with two chevrons beneath it.
 Sector marking: Three-digit sector number.
-Tactical-certified Uniformed Operator marking: Small blue stripe beneath the UOD decal. This stripe identifies the operator's tactical certification and is not a general vehicle trim marking.
+High-Speed configurations: Red stripe.
+Tactical configurations: Blue stripe.
+
+The red and blue stripes identify the vehicle configuration: red for High-Speed and blue for Tactical. The Tactical Package also has an occupant-eligibility requirement: at least one person in the vehicle must be TAC-certified. The certified occupant may be the passenger; the driver does not need to hold the certification if another occupant does.
 
 2. STANDARD UOD PACKAGE
-The Standard UOD Package is the baseline package referenced by the Tactical, Dodge Hornet Armored, and Mercedes-Benz Command configurations.
-Its complete item-by-item contents are not enumerated in this file. Do not invent additional baseline equipment.
+The Standard UOD Package includes:
+- The general emergency-lighting placements documented in Section 11.
+- Black vehicle body.
+- UOD falcon emblem with two chevrons beneath it.
+- Three-digit sector marking.
+- Configuration stripe where applicable: red for High-Speed and blue for Tactical.
+
+The Standard UOD Package is the baseline package referenced by the Tactical, Dodge Hornet Armored, and Mercedes-Benz Command configurations. Do not invent additional baseline equipment beyond the listed standard package items and the vehicle-specific configurations below.
 
 3. TACTICAL PACKAGE
 
@@ -43,6 +51,9 @@ Additional Tactical Package details:
 - A rifle mount is installed between the front seats.
 - A blue stripe beneath the UOD decal identifies a tactical-certified Uniformed Operator. The stripe denotes operator certification, not merely the vehicle package.
 
+TACTICAL OCCUPANT REQUIREMENT
+At least one occupant of a Tactical Package vehicle must be TAC-certified while the vehicle is in use. The certified person may be the passenger. The driver does not have to personally hold TAC certification if another occupant in the vehicle does.
+
 Do not authorize the Tactical Package on any vehicle other than the Ford Explorer and Chevrolet Tahoe.
 
 4. HIGH-SPEED PACKAGE
@@ -56,12 +67,14 @@ PACKAGE MODIFICATIONS
 | Suspect compartment | Omitted; no suspect compartment |
 | Lightweight carbon | Removed from package; not authorized |
 
-AUTHORIZED VEHICLES AND REMOVABILITY
+AUTHORIZED VEHICLES, CHECKOUT ELIGIBILITY, AND REMOVABILITY
 | Vehicle | High-Speed Package |
 | --- | --- |
 | Dodge Charger | Permanent |
 | Dodge Challenger | Permanent |
 | BMW X5 | Removable |
+
+A person checking out a High-Speed vehicle must be a member of the UOD Uniformed Speed Department.
 
 BMW X5 exception:
 - Standard UOD equipment remains installed.
@@ -133,6 +146,7 @@ SPECIALIZED PURSUIT CONFIGURATION
 
 The Audi RS6 Avant's custom V12, twin superchargers, hybrid powertrain, and nitrous are the approved configuration description. No horsepower, torque, top speed, acceleration, transmission, or other precise performance figures have been supplied; do not invent them.
 The vehicle is assigned to UOD Uniformed personnel with pursuit certification. Do not treat general UOD personnel as automatically eligible.
+The Audi's exterior stripe follows the High-Speed / specialized pursuit color convention: red.
 
 9. APPROVED VEHICLE CONFIGURATIONS
 
@@ -152,10 +166,30 @@ The vehicle is assigned to UOD Uniformed personnel with pursuit certification. D
 | Audi RS6 Avant | EXPERIMENTAL V12 PURSUIT |
 
 10. MOTORPOOL CHECKOUT
-UOD vehicles are checked out at the motorpool desk. Vehicles are issued through the desk rather than being permanently assigned to individual Operators.
-An informal in-universe joke holds that the motorpool desk clerk might be persuaded to issue a requested service vehicle. This is not a formal authorization rule or guaranteed service.
+UOD vehicles are checked out at the motorpool desk, not permanently assigned to individual Operators.
 
-Detailed checkout eligibility, special-vehicle approval, vehicle return, and recordkeeping procedures have not yet been specified.
+CHECKOUT ELIGIBILITY
+- High-Speed vehicle checkout requires the requesting person to be a member of the UOD Uniformed Speed Department.
+- A Tactical Package vehicle may be used only when at least one occupant is TAC-certified. The certified person may ride as a passenger; the driver does not need to be certified if another occupant is.
+- The Audi RS6 Avant is assigned to UOD Uniformed personnel with pursuit certification.
+
+CHECKOUT RECORD FIELDS
+The desk records:
+- Unit ID.
+- Car / vehicle.
+- Package.
+- Employee name(s).
+- Employee ID(s).
+- Rank(s).
+- License plate.
+- Checkout time.
+
+FLEET AVAILABILITY
+Departments usually keep approximately 5–9 examples of the same vehicle model. This is a usual fleet practice, not a hard universal quantity.
+
+The desk clerk is an established in-universe character and may be joked about as being persuadable when issuing a requested service vehicle. This is not a formal authorization rule.
+
+Return procedures, overdue-vehicle handling, and damage inspections have not yet been specified.
 
 11. EMERGENCY LIGHTING PLACEMENT — GENERAL
 
