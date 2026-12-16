@@ -26,6 +26,7 @@ SFOC does not provide protection for moving cargo, convoys, or other mobile targ
 5. MEDICAL / CORRECTIONS
 CTRA operates its own hospitals and detention facilities / jails.
 CTRA detention facilities are usually staffed by SFOC and UOD Civil.
+SFOC holds command authority within CTRA detention facilities. UOD Civil assists with staffing but does not hold facility command.
 Medicare Stationary supports and maintains Med Core facilities.
 
 6. ROBLOX WORLD APPLICATION
