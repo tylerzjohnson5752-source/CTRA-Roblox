@@ -1,0 +1,22 @@
+{
+  "name": "CTRA-Roblox",
+  "globIgnorePaths": ["**/.gitkeep"],
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "CTRA": { "$path": "Scripts/Shared" }
+    },
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "CTRA": { "$path": "Scripts/Server" }
+    },
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "StarterPlayerScripts": {
+        "$className": "StarterPlayerScripts",
+        "CTRA": { "$path": "Scripts/Client" }
+      }
+    }
+  }
+}
